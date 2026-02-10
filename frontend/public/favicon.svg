@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 2l3.09 6.26L22 9.27l-6.91 6.91L12 22l6.91-6.91L22 9.27l-6.91-6.91L12 2z"/>
+  <path d="M12 2l3.09 6.26L22 9.27l-6.91 6.91L12 22l6.91-6.91L22 9.27l-6.91-6.91L12 2z"/>
+  <text x="12" y="16" font-size="8" font-weight="bold" text-anchor="middle" fill="currentColor">TB</text>
+</svg>
